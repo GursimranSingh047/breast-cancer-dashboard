@@ -1,0 +1,8 @@
+# Pinned versions prevent the PyArrow / NumPy crash seen with global packages.
+streamlit==1.59.1
+numpy==2.2.6
+pandas==2.2.3
+pyarrow==19.0.1
+plotly==6.1.2
+scikit-learn==1.7.2
+fpdf2==2.8.3
