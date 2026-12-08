@@ -1,6 +1,6 @@
 """
 Breast Cancer Diagnostic Dashboard
-===================================
+==================================
 
 A professional Streamlit application for exploring the Wisconsin Breast
 Cancer Diagnostic dataset, training and comparing multiple classifiers,
